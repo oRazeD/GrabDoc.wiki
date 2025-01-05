@@ -28,8 +28,6 @@ The `Custom` baker type can be fed any material Node Group you create for handli
 ### Map Preview
 Map Preview utilizes the Baker system, allowing you to preview your scene real-time in the EEVEE, Cycles, or Workbench render engines! This avoids needing to constantly re-export and validate newly baked textures.
 
-While Map Preview is quite stable functionality, it is technically a separate; temporary environment which comes with some intrinsic risk of instability. There are a few edge cases that may require you to force undo back to "safety", but these only tend to happen when doing excessive work inside the preview. Scene corruption is INCREDIBLY unlikely, but crashes can occur on very rare occasion while exiting preview in heavy scenes.
-
 &nbsp;
 
 Continue reading [here](https://github.com/oRazeD/GrabDoc/wiki/Technical#bake-maps).
