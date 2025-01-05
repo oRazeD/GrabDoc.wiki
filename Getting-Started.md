@@ -7,8 +7,6 @@ When opening a fresh scene, you will need to run GrabDoc's initialization proces
 
 Most elements in GrabDoc include tooltips (hover over with mouse) describing basic functionality, you can always read these if you forget specific contextual information without needing to come back here.
 
-Continue reading [here](https://github.com/oRazeD/GrabDoc/wiki/Technical#start).
-
 ## Scene
 Scene and scene object configuration.
 
