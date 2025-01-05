@@ -16,7 +16,7 @@ Every available baker type in GrabDoc (except `Custom`) uses a snippet of Blende
 Creating multiple of the same baker is as simple as clicking the plus (+) button to the far right of each baker.
 
 ### Connecting Node Sockets
-GrabDoc can parse the inputs of the LAST node in your material's node chain (the node before `Material Output`). If any input names on the node match accepted inputs on the Baker, GrabDoc will automatically link these sockets to the Baker non-destructively, allowing you to bake with that data mixed in. Once the baking operation is finished, GrabDoc will return all originally placed socket connections.
+GrabDoc can parse the inputs of the LAST node in your material's node tree (the node before `Material Output`). If any input names on the node match accepted inputs on the Baker, GrabDoc will automatically link these sockets to the Baker non-destructively, allowing you to bake with that data mixed in. Once the baking operation is finished, GrabDoc will return all originally placed socket connections.
 
 A good example of this in action is mixing normal maps or getting occlusion data from pre-baked normal textures: TODO
 
