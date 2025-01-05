@@ -1,1 +1,1 @@
-TODO
+Consider supporting me by getting my add-ons on [Gumroad](https://razed.gumroad.com/) or by sending a tip via [Ko-fi](https://ko-fi.com/razed)!
