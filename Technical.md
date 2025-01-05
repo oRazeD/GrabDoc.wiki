@@ -1,8 +1,3 @@
-## Start
-Read basic information [here](https://github.com/oRazeD/GrabDoc/wiki/Getting-Started#start).
-
-TODO
-
 ## Scene
 Read basic information [here](https://github.com/oRazeD/GrabDoc/wiki/Getting-Started#scene).
 
