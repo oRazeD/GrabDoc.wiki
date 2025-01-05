@@ -1,5 +1,6 @@
-This page will describe the high-level functionality contained within GrabDoc's UI. Below is a cheat sheet quick starter, if that's all you need:
+This page will describe the high-level functionality contained within GrabDoc's UI. 
 
+Below is a cheat sheet quick starter, if that's all you need:
 ![grabdoc_cheat_sheet](https://github.com/user-attachments/assets/a18a8c63-3414-4843-b6f6-86e6dbf162b5)
 
 ## Start
