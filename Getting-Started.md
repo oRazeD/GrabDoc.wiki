@@ -5,9 +5,11 @@ This documentation page will explain the high-level functionality stored within 
 ![grabdoc_getting_started](https://github.com/user-attachments/assets/383bd487-1799-4a47-b317-e2f600cd942a)
 
 ## Start
-When opening a fresh scene, you will need to run GrabDoc's "initialization" process. Simply click `Setup Scene` at the top of the header and GrabDoc will do the rest!
+When opening a fresh scene, you will need to run GrabDoc's "initialization" process. Simply click `Setup Scene` at the top of the header and GrabDoc will do the rest! Once scene is complete, the rest of the UI should become visible.
 
-Once the scene is setup, the rest of the UI should become visible.
+&nbsp;
+
+Continue reading [here](https://github.com/oRazeD/GrabDoc/wiki/Technical#start).
 
 ## Scene
 Scene and scene object configuration.
@@ -27,8 +29,6 @@ Continue reading [here](https://github.com/oRazeD/GrabDoc/wiki/Technical#output)
 
 ## Bake Maps
 Allows you to configure, preview, and directly export individual bake map types. All bakers have extensive customizability, as well as the ability to create duplicates.
-
-Every available baker type in GrabDoc (except `Custom`) uses a snippet of Blender shader code to efficiently construct and deconstruct a desired render target / material Node Group.
 
 The `Custom` baker type can be fed any material Node Group you create for baking under more niche cases.
 
