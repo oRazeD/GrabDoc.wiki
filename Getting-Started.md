@@ -2,7 +2,12 @@ A majority of the elements in GrabDoc include tooltips (hover over with mouse) d
 
 This documentation page will explain the high-level functionality stored within each UI panel.
 
-![grabdoc_getting_started](https://github.com/user-attachments/assets/358c5830-f713-458f-a37f-2c613ea6074f)
+![grabdoc_getting_started](https://github.com/user-attachments/assets/383bd487-1799-4a47-b317-e2f600cd942a)
+
+## Start
+When opening a fresh scene, you will need to run GrabDoc's "initialization" process. Simply click `Setup Scene` at the top of the header and GrabDoc will do the rest!
+
+Once the scene is setup, the rest of the UI should become visible.
 
 ## Scene
 Scene and scene object configuration.
