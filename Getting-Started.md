@@ -1,6 +1,6 @@
-This page will describe the high-level functionality contained within GrabDoc's UI.
+This page will describe the high-level functionality contained within GrabDoc's UI. Below is a cheat sheet quick starter, if that's all you need:
 
-![grabdoc_getting_started](https://github.com/user-attachments/assets/383bd487-1799-4a47-b317-e2f600cd942a)
+![grabdoc_cheat_sheet](https://github.com/user-attachments/assets/a18a8c63-3414-4843-b6f6-86e6dbf162b5)
 
 ## Start
 When opening a fresh scene, you will need to run GrabDoc's initialization process. Simply click `Setup Scene` at the top of the header and GrabDoc will do the rest! Once setup is complete, the rest of the UI should become visible.
