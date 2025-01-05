@@ -1,11 +1,11 @@
-A majority of the elements in GrabDoc include tooltips (hover over with mouse) describing core functionality.
-
-This documentation page will explain the high-level functionality stored within each UI panel.
+This page will describe the high-level functionality contained within GrabDoc's UI.
 
 ![grabdoc_getting_started](https://github.com/user-attachments/assets/383bd487-1799-4a47-b317-e2f600cd942a)
 
 ## Start
-When opening a fresh scene, you will need to run GrabDoc's "initialization" process. Simply click `Setup Scene` at the top of the header and GrabDoc will do the rest! Once scene is complete, the rest of the UI should become visible.
+When opening a fresh scene, you will need to run GrabDoc's initialization process. Simply click `Setup Scene` at the top of the header and GrabDoc will do the rest! Once setup is complete, the rest of the UI should become visible.
+
+Most elements in GrabDoc include tooltips (hover over with mouse) describing basic functionality, you can always read these if you forget specific contextual information without needing to come back here.
 
 Continue reading [here](https://github.com/oRazeD/GrabDoc/wiki/Technical#start).
 
@@ -22,12 +22,14 @@ Texture export configuration. Includes most of the options you expect when expor
 Continue reading [here](https://github.com/oRazeD/GrabDoc/wiki/Technical#output).
 
 ## Bake Maps
-Allows you to configure, preview, and directly export individual bake map types. All bakers have extensive customizability, as well as the ability to create duplicates.
+Allows you to configure, preview, and directly export individual bake map types. All bakers have extensive unique and shared customizability.
 
-The `Custom` baker type can be fed any material Node Group you create for baking under more niche cases.
+Creating multiple of the same baker is as simple as clicking the plus (+) button to the far right of each baker. New bakers will have default property values. 
+
+The `Custom` baker type can be fed any material Node Group you create for more niche baking cases.
 
 ### Map Preview
-Map Preview allows you to preview your scene real-time in viewport utilzing the EEVEE, Cycles, or Workbench render engines! This automation avoids the user needing to constantly re-export and validate newly baked textures.
+Map Preview allows you to preview your scene real-time in viewport utilizing the EEVEE, Cycles, or Workbench render engines! This automation avoids the user needing to constantly re-export and validate newly baked textures.
 
 Continue reading [here](https://github.com/oRazeD/GrabDoc/wiki/Technical#bake-maps).
 
