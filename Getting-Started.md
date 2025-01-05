@@ -2,7 +2,7 @@ A majority of the elements in GrabDoc include tooltips (hover over with mouse) d
 
 This documentation page will explain the high-level functionality stored within each UI panel.
 
-![grabdoc_getting_started](https://github.com/user-attachments/assets/f9c0343a-7e49-4973-9b0a-192a1f931d7b)
+![grabdoc_getting_started](https://github.com/user-attachments/assets/358c5830-f713-458f-a37f-2c613ea6074f)
 
 ## Scene
 Scene and scene object configuration.
