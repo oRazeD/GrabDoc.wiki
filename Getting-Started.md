@@ -7,8 +7,6 @@ This documentation page will explain the high-level functionality stored within 
 ## Start
 When opening a fresh scene, you will need to run GrabDoc's "initialization" process. Simply click `Setup Scene` at the top of the header and GrabDoc will do the rest! Once scene is complete, the rest of the UI should become visible.
 
-&nbsp;
-
 Continue reading [here](https://github.com/oRazeD/GrabDoc/wiki/Technical#start).
 
 ## Scene
@@ -16,14 +14,10 @@ Scene and scene object configuration.
 
 GrabDoc creates several scene objects on setup that may be edited globally from here.
 
-&nbsp;
-
 Continue reading [here](https://github.com/oRazeD/GrabDoc/wiki/Technical#scene).
 
 ## Output
 Texture export configuration. Includes most of the options you expect when exporting a render from native Blender output settings.
-
-&nbsp;
 
 Continue reading [here](https://github.com/oRazeD/GrabDoc/wiki/Technical#output).
 
@@ -35,15 +29,11 @@ The `Custom` baker type can be fed any material Node Group you create for baking
 ### Map Preview
 Map Preview allows you to preview your scene real-time in viewport utilzing the EEVEE, Cycles, or Workbench render engines! This automation avoids the user needing to constantly re-export and validate newly baked textures.
 
-&nbsp;
-
 Continue reading [here](https://github.com/oRazeD/GrabDoc/wiki/Technical#bake-maps).
 
 ## Pack Maps
 Allows you to configure and manually pack textures you have previously exported from the `Output` panel.
 
 The `Pack on Export` setting is available in the `Output` panel if you'd like this functionality to run on every export.
-
-&nbsp;
 
 Continue reading [here](https://github.com/oRazeD/GrabDoc/wiki/Technical#pack-maps).
