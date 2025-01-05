@@ -1,5 +1,7 @@
 A majority of the UI elements in GrabDoc have tooltips (hover with mouse) explaining basic purpose and things to be aware of. The rest of this page will explain the high-level functionality stored within each UI panel.
 
+![grabdoc_getting_started](https://github.com/user-attachments/assets/6888fe36-6d01-45dc-a86f-3de89c1572e6)
+
 ## Scene
 TODO
 
