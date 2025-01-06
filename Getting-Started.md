@@ -4,7 +4,9 @@ Below is a cheat sheet quick starter, in case that's all you need:
 ![grabdoc_cheat_sheet](https://github.com/user-attachments/assets/f0110210-f049-41c8-b3bf-db3ce767e082)
 
 ## Start
-When opening a fresh scene, you will need to run GrabDoc's initialization process. Simply click `Setup Scene` at the top of the header and GrabDoc will do the rest! Once setup is complete, the rest of the UI should become visible. If you ever need to remove all GrabDoc data from the scene, just click the X button to the right of the `Setup / Rebuild Scene` button you pressed before. This button can also be useful to repair scenes if your current scene is based on an older version of GrabDoc than the one you have now.
+When opening a fresh scene, you will need to run GrabDoc's initialization process. Simply click `Setup Scene` at the top of the header and GrabDoc will do the rest! Once setup is complete, the rest of the UI should become visible. 
+
+If you ever need to remove all GrabDoc data from the scene, just click the X button to the right of the `Setup / Rebuild Scene` button you pressed before. This button can also be useful to repair scenes if your current scene is based on an older version of GrabDoc than the one you have now.
 
 Most elements in GrabDoc include tooltips (hover over with mouse) describing basic functionality, you can always read these if you forget specific contextual information without needing to come back here.
 
