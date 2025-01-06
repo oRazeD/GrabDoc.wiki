@@ -35,4 +35,4 @@ A `Pack on Export` setting is available in the `Output` panel if you'd like this
 
 ***
 
-Continue reading advanced documentation [here](https://github.com/oRazeD/GrabDoc/wiki/Technical).
+Continue reading advanced documentation [here](https://github.com/oRazeD/GrabDoc/wiki/Advanced).
