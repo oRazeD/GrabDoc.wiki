@@ -3,9 +3,6 @@ Below is a list (in no particular order) of common road bumps you may run into w
 ### Objects missing from preview and or exports
 The most common cause of this is the render visibility on the affected objects or parent collection is disabled.
 
-### Supported Alpha input not working
-Some bake maps lack internal node group links to the `Alpha` input, this is something that should be rectified in the future.
-
 ### Presets not saving all options
 Presets, Marmoset Toolbag, and Channel Packing functionality only support the first / default generated bake maps. Multi-baker support may be added to these components of GrabDoc in the future.
 
