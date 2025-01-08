@@ -1,7 +1,7 @@
 This page will describe the high-level functionality contained within GrabDoc. 
 
 Below is a cheat sheet quick starter, in case that's all you need:
-![grabdoc_cheat_sheet](https://github.com/user-attachments/assets/fb0db31c-27c2-4c3d-92f7-8c8c5ff647c0)
+![grabdoc_cheat_sheet](https://github.com/user-attachments/assets/cd3be3bd-af53-448e-9d9a-966681d08fac)
 
 ## Start
 When starting a new scene, you will need to run GrabDoc's initialization process.
