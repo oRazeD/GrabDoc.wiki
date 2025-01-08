@@ -53,8 +53,6 @@ Based on: https://docs.blender.org/manual/en/latest/render/cycles/render_setting
 A higher filter width can improve aliasing or "sharp" pixels. Some bakers like Material ID benefit from very low filter widths to improve masking and color picker performance.
 #### Bake Groups
 Restrict rendered object visibility to all objects contained in a single root collection.
-#### Export Plane
-Export the background plane for previewing your texture in other software.
 #### Pack on Export
 Output a "packed" texture when exporting. Comes with additional option for automatically deleting the individually exported textures that were packed.
 
