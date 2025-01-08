@@ -72,7 +72,8 @@ You can create your own material Node Groups and feed it to the `Custom` baker t
 #### Socket Supported Bakers
 GrabDoc can read the inputs of the **LAST** node in your material's node tree (the node before `Material Output`), which is usually a Principled BSDF node. 
 
-Many bakers either support or require manual links to the last node to bake properly. This means you may need to have the Shader Editor open to continue, with materials applied to your rendered objects.
+Many bakers either support or require manual links to the last node to bake properly. This means you may need to have the Shader Editor open to continue, with materials applied to your rendered objects. Below is a GIF showing this scenario with Emissive and Base Color respectively:
+![socketsupport](https://github.com/user-attachments/assets/ff30cf67-1953-4a9e-818a-6d7d3c768af3)
 
 GrabDoc does a ton of work behind the scenes, among adding the bakers' node group to each rendered object's materials non-destructively. If an object' material slot does not contain a material, a temporary material will be automatically generated.
 
