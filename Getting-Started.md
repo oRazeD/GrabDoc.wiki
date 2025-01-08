@@ -29,6 +29,28 @@ Attach any square texture image to model with underlaid reference.
 ## Output
 Texture export configuration, includes most of the options you expect when exporting a render from native Blender.
 
+Based on: https://docs.blender.org/manual/en/latest/files/media/image_formats.html#saving-images
+
+#### Engine
+Allows you to select between the GrabDoc and Marmoset Toolbag 3&4 baking engines. Marmoset Toolbag baking provides a more grounded baking result with less overall "quirks", at the cost of flexibility. Bakers that [require socket connections](https://github.com/oRazeD/GrabDoc/wiki/Getting-Started/#socket-supported-bakers) are not compatible with Marmoset Toolbag as it is not compatible with Blender's Shader Editor.
+
+Marmoset Toolbag 5 is not currently supported as no contributor owns it, feel free to make an [issue](https://github.com/oRazeD/GrabDoc/issues/new/choose) if newer version throw a specific exception.
+
+This functionality is not available on the [Extensions](https://extensions.blender.org/add-ons/grabdoc/) platform due to licensing restrictions.
+#### Path
+By default, the output path is set to a relative path right next to your project file. GrabDoc will not let you export if the project file has not been saved, you can get behind this by setting a manual / absolute path.
+#### Format
+Supports the most common texture map formats, including:
+- PNG (8/16 bit)
+- TIFF (8/16 bit)
+- TGA (8 bit)
+- EXR (16/32 bit)
+
+PNG format compression is lossless.
+#### Filtering
+Based on: https://docs.blender.org/manual/en/latest/render/cycles/render_settings/film.html#pixel-filter
+
+A higher filter width can improve aliasing or "sharp" pixels. Some bakers like Material ID benefit from very low filter widths to improve masking and color picker performance.
 #### Bake Groups
 Restrict rendered object visibility to all objects contained in a single root collection.
 #### Export Plane
@@ -37,7 +59,7 @@ Export the background plane for previewing your texture in other software.
 Output a "packed" texture when exporting. Comes with additional option for automatically deleting the individually exported textures that were packed.
 
 ## Bake Maps
-Configure, preview, and individually export bakers. All bakers have extensive unique and shared customizability.
+Configure, preview, and individually export bakers. All bakers have extensive unique and shared customizability with self-explanatory tooltips.
 
 #### Map Preview
 Allows you to preview your baker result in the viewport in real-time utilizing the EEVEE, Cycles, or Workbench render engines! This automation avoids needing to constantly re-export and validate newly baked textures.
@@ -47,10 +69,12 @@ While Map Preview is a stable feature, it can be good to avoid doing modeling wo
 Creating multiple of the same baker is as simple as clicking the plus (+) button to the far right of each baker. New bakers will have default settings. 
 #### Custom Baker
 You can create your own material Node Groups and feed it to the `Custom` baker type, useful for more niche baking cases.
-#### External Socket Bakers
-Many bakers either support or require manual links to the Principled BSDF node (the node before material output) in the Material to bake properly. This means you may need to have the Shader Editor open to continue, with materials applied to your rendered objects.
+#### Socket Supported Bakers
+GrabDoc can read the inputs of the **LAST** node in your material's node tree (the node before `Material Output`), which is usually a Principled BSDF node. 
 
-GrabDoc does the grunt work behind the scenes of adding the bakers' node group to each rendered object's materials, as well as cleanup afterward. If an object' material slot does not contain a material, a temporary material will be automatically generated.
+Many bakers either support or require manual links to the last node to bake properly. This means you may need to have the Shader Editor open to continue, with materials applied to your rendered objects.
+
+GrabDoc does a ton of work behind the scenes, among adding the bakers' node group to each rendered object's materials non-destructively. If an object' material slot does not contain a material, a temporary material will be automatically generated.
 
 Bakers requiring input connections:
 - Roughness
@@ -60,16 +84,19 @@ Bakers requiring input connections:
 
 NOTE: You aren't technically restricted to using the Principled BSDF node in your materials. As long as the input names of the "last" node are identical to what the baker is expecting, it will correctly link everything correctly.
 
+#### Mix-in Bakes
+Use textures generated from prior bakes as "mix-ins" for current bakes (usually Normals)!
+
+A simple use case example of this in action is mixing normal maps or getting occlusion data from pre-baked normal textures: **TODO**
+
 #### Configure UI Visibility
 At the top right of the `Bake Maps` UI (wheel cog icon), you can configure the visibility of all existing bakers in the scene.
 
 ## Pack Maps
 Allows you to configure and manually pack the last exported textures from the `Output` panel.
 
+When packing with RGB bakers (as opposed to grayscale), the channel packer will pick the respective channel of the channel it is being packed into. For example, if you plug in the `Normals` baker into the `G` packed channel, the `G` channel of the exported normal map will be packed into the same channel of the new texture.
+
 A `Pack on Export` setting is available in the `Output` panel if you'd like this functionality to run on every export.
 
-NOTE: Texture packing is the act of condensing several textures into the RGBA channels of a single texture to decrease the memory footprint.
-
-***
-
-Continue reading advanced documentation [here](https://github.com/oRazeD/GrabDoc/wiki/Advanced).
+NOTE: Texture packing is the act of condensing several textures into the RGBA channels of a single texture to decrease memory footprint.
