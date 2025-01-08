@@ -85,11 +85,10 @@ Bakers requiring input connections:
 NOTE: You aren't technically restricted to using the Principled BSDF node in your materials. As long as the input names of the "last" node are identical to what the baker is expecting, it will correctly link everything correctly.
 
 #### Mix-in Bakes
+Use textures generated from prior bakes as "mix-ins" for new bakes!
+
+Below is a standard example of possible use cases; mixing normal maps or getting occlusion data from pre-baked normal textures (lines visible in preview are GIF artifacts):
 ![mixingtextures](https://github.com/user-attachments/assets/b00b62d3-0ccf-4019-8dae-195a8c6cb8f8)
-
-Use textures generated from prior bakes as "mix-ins" for current bakes (usually Normals)!
-
-A simple use case example of this in action is mixing normal maps or getting occlusion data from pre-baked normal textures: **TODO**
 
 #### Configure UI Visibility
 At the top right of the `Bake Maps` UI (wheel cog icon), you can configure the visibility of all existing bakers in the scene.
