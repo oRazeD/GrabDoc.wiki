@@ -100,3 +100,17 @@ When packing with RGB bakers (as opposed to grayscale), the channel packer will 
 A `Pack on Export` setting is available in the `Output` panel if you'd like this functionality to run on every export.
 
 NOTE: Texture packing is the act of condensing several textures into the RGBA channels of a single texture to decrease memory footprint.
+
+## User Preferences
+There are a handful of User Preferences you can tweak to slightly shape your personal working experience.
+
+#### Marmoset EXE Path
+The path to your Marmoset Toolbag 3 or 4 executable. This is necessary for using the Marmoset bridge in GrabDoc.
+#### Render Within Frustrum
+Attempt to ignore objects out of the relevant camera view from rendering. Can improve render speed in large scenes but may fail to apply materials correctly in niche cases causing void objects in render.
+#### Auto-exit Preview Camera
+Whether you should automatically leave the camera view when exiting a Map Preview.
+#### Disable Keybinds in Preview
+By default, pressing escape while in Map Preview automatically exits preview.
+
+This can get in the way of other modal operators, causing some workflow friction.
